@@ -1,0 +1,162 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.title{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    /* border: 2px solid red; */
+    margin-top: 2.5rem;
+    font-size: 20px;
+    font-weight: bold
+}
+.title1{
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    /* border: 2px solid red; */
+    margin-top: 2.5rem;
+    font-size: 23px;
+    font-weight: bold;
+}
+.editpage{
+   /* font-size: 23px; */
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-weight: bold;
+   margin-top: 6rem;
+}
+.editpage,label{
+     font-size: 23px;
+
+}
+.inp1{
+   margin-left: 1.1rem;
+   border-radius: 8px;
+   height: 34px;
+   width: 14rem;
+   font-size: 18px;
+   background-color: rgb(162, 162, 162,0.5);
+   border: 1px solid rgb(162, 162, 162,0.2);
+   text-indent: 15px;
+}
+.inp1:hover{
+   border: 1px solid rgb(162, 162, 162,0.2);
+   background-color: rgb(162, 162, 162,0.7);
+}
+.inp1:active{
+     border: 2px solid rgb(162, 162, 162,0.2);
+   background-color: rgb(162, 162, 162,0.7);
+}
+.inp2{
+    margin-left: 3rem;
+     border-radius: 10px;
+   height: 34px;
+   font-size: 18px;
+   width: 14rem;
+    background-color: rgb(162, 162, 162,0.5);
+   border: 1px solid rgb(162, 162, 162,0.2);
+   text-indent: 15px;
+}
+.butadd{
+    font-size: 16px;
+    height: 37px;
+    width: 90px;
+    font-weight: bold;
+    border-radius: 18px;
+    background-color: rgb(16, 201, 16);
+    border: 2px solid rgb(16, 201, 16);
+}
+.butadd:hover{
+    background-color: rgb(16, 201, 16,0.5);
+    border: 2px solid rgb(16, 201, 16);
+    color: red;
+}
+.btnadd{
+     font-size: 16px;
+    height: 37px;
+    width: 7rem;
+    font-weight: bold;
+    border-radius: 6px;
+    margin-top: 3rem;
+     background-color: rgb(159, 157, 157);
+    border: 2px solid gray;
+}
+.btnadd:hover{
+    background-color: rgb(165, 161, 161,0.8);
+    border: 2px solid gray;
+    color: blue;
+}
+.btnback{
+    font-size: 16px;
+    height: 33px;
+    width: 85px;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-top: 0rem;
+    background-color: rgb(159, 157, 157);
+    border: 2px solid gray;
+}
+.btnback:hover{
+    background-color: rgb(165, 161, 161,0.8);
+    border: 2px solid gray;
+    color: blue;
+}
+.divbtn1{
+    position: relative;
+    left: -25rem;
+    top: 1rem;
+}
+
+.divbtn2{
+    position: relative;
+    left: -14rem;
+    top: -1rem;
+}
+.showtable{
+    /* border: 2px solid black; */
+    /* margin: 4rem; */
+    margin-top: 2rem;
+    margin-left: 7rem;
+    margin-right: 4rem;
+    padding-left: 11rem;
+    text-align: center;
+}
+.tablehead th{
+    border: 3px solid black;
+    padding: 10px;
+    height: 3rem;
+    width: 10rem; 
+    font-size: 19px;
+}
+.tablehead td{
+    border: 3px solid black;
+     padding: 8px;
+     font-size: 16px;
+     font-weight: 500;
+}
+.btnedit{
+    height: 2rem;
+    width: 4rem;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 18px;
+    background-color:rgb(230, 114, 133);
+    border: 2px solid rgb(230, 114, 133);
+}
+.btnedit:hover{
+    background-color:rgb(230, 114, 133,0.7);
+    border: 2px solid rgb(230, 114, 133);
+   color: rgb(6, 3, 107);
+}
+.btndelete{
+    height: 2rem;
+    width: 4.8rem;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 18px;
+    background-color: red;
+    border: 2px solid red;
+}
+.btndelete:hover{
+    background-color: rgb(248, 6, 6,0.7);
+    border: 2px solid red;
+}

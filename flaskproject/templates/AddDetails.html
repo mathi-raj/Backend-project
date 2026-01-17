@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Details</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='css/main.css')}}"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+   <div class="title">
+        <h1>Flask project connected with Database</h1>
+    </div>
+    <div class="title1">
+        <h2> Students Datas</h2>
+    </div>
+    {% block content %}
+    <div class="text-end divbtn1">
+        <a href="{{url_for('homepage')}}"><button class="btnback">Back</button></a>
+    </div>
+<div class="editpage text-center align-item-center  ">
+<form method="POST">
+    <label for="">Name :</label>
+    <input class="inp1" type="text" name="name" required><br/><br/>
+    <label for="">Rollno :</label>
+    <input class="inp1" type="number" name="rollno" required><br/><br/>
+    <label for="">Age :</label>
+    <input class="inp2" type="number" name="age" required><br/><br/>
+    <label for="">Course :</label>
+    <input class="inp1" type="text" name="course" required><br/><br/>
+    <button class="butadd">Submit</button>
+</form>
+</div>
+{% endblock %}
+</body>
+</html>
